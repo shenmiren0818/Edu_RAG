@@ -1,0 +1,8 @@
+# .gitignore 文件内容示例，下列文件或目录都不会受到git的影响
+__pycache__
+.idea
+.venv
+*.pyc
+*.log
+.env
+models/
