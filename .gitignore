@@ -5,4 +5,14 @@ __pycache__
 *.pyc
 *.log
 .env
-models/
+bert-base-chinese/
+bert-query-classifier-500/
+bge-m3/
+bge-reranker-large/
+bge-reranker-v2-m3/
+m3e-base/
+nlp_bert_document-segmentation_chinese-base/
+
+
+
+
